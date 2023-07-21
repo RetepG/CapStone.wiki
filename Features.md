@@ -6,11 +6,11 @@
 # 1. Items/Products
 * Users that are logged in can create, update, delete listings made by the user
 
-# 2. Cart/Checkout
-* Users that are logged in can add items that they don't own to their shopping cart and make purchases
-
-# 3. Reviews
+# 2. Reviews
 * Logged in users can create, update, delete their review on products they don't own
+
+# 3. Cart/Checkout
+* Users that are logged in can add items that they don't own to their shopping cart and make purchases
 
 # 4. Search
 * You can search for specific items
